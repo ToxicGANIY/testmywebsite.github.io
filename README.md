@@ -1,6 +1,9 @@
 # testmywebsite.github.io
 hello its my first website!
 
+[Открыть Сайт!](https://toxicganiy.github.io/testmywebsite.github.io/)
+
+
 UPDATE 3.2(Последнее)
 Удалена кнопка (Пруфы Билли)
 Теперь можно посмотреть все цитаты без рандома
